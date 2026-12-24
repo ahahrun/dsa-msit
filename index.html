@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Data Structures Portfolio</title>
+    <meta
+      name="claude:search"
+      content="A one-page data structures portfolio with a reflection, an assignment on stacks and queues, and an employee records design proposal. Readers scroll or jump between sections."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Data Structures Portfolio</h1>
+
+      <details id="reflection" open>
+        <summary><h2>Reflection 1</h2></summary>
+        <h3>1. What did you learn about static and dynamic data structures?</h3>
+        <p>
+          I learned that static and dynamic data structures differ in how they handle data. As the words suggest, static
+          data structures cannot grow or shrink in size, while dynamic data structures can. This makes dynamic
+          structures more flexible, but they may also have disadvantages in terms of memory usage and storage
+          management.
+        </p>
+        <h3>2. What is the most important consideration when selecting a data structure?</h3>
+        <p>
+          The most important consideration is making sure that the selected data structure aligns with the project’s
+          needs and requirements to avoid encountering problems in the future.
+        </p>
+        <h3>3. When would you select an array instead of a linked list?</h3>
+        <p>
+          I would select an array instead of a linked list when I don’t need flexibility and the number of elements is
+          fixed or constant.
+        </p>
+        <h3>4. When would you select a stack or queue?</h3>
+        <p>
+          I would select a stack when a project follows the LIFO (Last In, First Out) principle, where the last element
+          added is the first one removed. I would use a queue when the project follows the FIFO (First In, First Out)
+          principle.
+        </p>
+        <h3>5. As an IT professional, how can you apply appropriate data structure selection?</h3>
+        <p>
+          As an IT professional, I can apply appropriate data structure selection when handling customer or client data.
+          By choosing the right data structure, I can make sure that data is organized, managed, and accessed
+          efficiently.
+        </p>
+      </details>
+      <details id="assignment" open>
+        <summary><h2>Assignment 1</h2></summary>
+        <div class="w">
+          <table>
+            <tr>
+              <th>Scenario</th>
+              <th>System Requirement</th>
+            </tr>
+            <tr>
+              <td>A. Student Records</td>
+              <td>Store the identification numbers of 100 students whose capacity is predetermined.</td>
+            </tr>
+            <tr>
+              <td>B. Browser History</td>
+              <td>Allow users to return to the most recently visited page.</td>
+            </tr>
+            <tr>
+              <td>C. Printing Services</td>
+              <td>Process documents in the order they are submitted.</td>
+            </tr>
+            <tr>
+              <td>D. Enrollment Records</td>
+              <td>Allow student records to be inserted and deleted as enrollment changes.</td>
+            </tr>
+          </table>
+        </div>
+        <p><strong>Instructions:</strong></p>
+        <ol>
+          <li>Choose two (2) from the given scenarios.</li>
+          <li>Draw your proposed data structure using boxes, arrows, or other appropriate representations.</li>
+          <li>Provide the executable code.</li>
+          <li>Add comments to document how the data will be inserted, accessed, and removed.</li>
+        </ol>
+        <h3>B. Browser History — Stack (LIFO)</h3>
+        <p>
+          <strong>Explanation:</strong><br />A stack is used in browser history because it follows the LIFO (Last In,
+          First Out) principle. This means that the most recently visited webpage is the first one accessed when the
+          user clicks the Back button.
+        </p>
+        <p>
+          For example, if a user visits Page 1, Page 2, and then Page 3, clicking the Back button removes Page 3 from
+          the top of the stack and returns the user to Page 2.
+        </p>
+        <ul>
+          <li>Insert (Push): Add a newly visited webpage to the top of the stack.</li>
+          <li>Access (Peek): View the current webpage at the top.</li>
+          <li>Remove (Pop): Remove the current webpage when the user clicks Back.</li>
+        </ul>
+        <h3>C. Printing Services — Queue (FIFO)</h3>
+        <p>
+          <strong>Explanation:</strong><br />A queue is used in printing services because it follows the FIFO (First In,
+          First Out) principle. This means that the first document submitted is also the first document to be printed.
+        </p>
+        <p>
+          For example, if three users submit Documents A, B, and C in that order, Document A will be printed first,
+          followed by Document B and then Document C.
+        </p>
+        <ul>
+          <li>Insert (Enqueue): Add a newly submitted document to the rear of the queue.</li>
+          <li>Access (Front): Check which document is next to be printed.</li>
+          <li>Remove (Dequeue): Remove a document from the front after it has been printed.</li>
+        </ul>
+      </details>
+      <details id="activity" open>
+        <summary><h2>Class Activity: Design the Employee Records Structure</h2></summary>
+        <p><strong>Scenario: A company needs to manage 1,000 employee records.</strong></p>
+        <ul>
+          <li>Register a new employee.</li>
+          <li>Search by employee ID.</li>
+          <li>Update an employee record.</li>
+          <li>Display records in ascending ID order.</li>
+          <li>Retrieve employee information efficiently.</li>
+        </ul>
+        <p><strong>Your design tasks</strong></p>
+        <ol>
+          <li>Define at least five interface operations.</li>
+          <li>State at least five invariants.</li>
+          <li>Analyze time and space costs.</li>
+          <li>Compare array, linked list, and hash table.</li>
+          <li>Recommend a structure or combination and justify the choice.</li>
+        </ol>
+        <h3>1. Interface operations</h3>
+        <div class="w">
+          <table>
+            <tr>
+              <th>Operation</th>
+              <th>Description</th>
+              <th>Result</th>
+            </tr>
+            <tr>
+              <td>register(record)</td>
+              <td>Adds a new employee</td>
+              <td>Fails if the ID already exists</td>
+            </tr>
+            <tr>
+              <td>search(id)</td>
+              <td>Finds an employee by ID</td>
+              <td>Record or “not found”</td>
+            </tr>
+            <tr>
+              <td>update(id, newData)</td>
+              <td>Changes fields other than the ID</td>
+              <td>Success or “not found”</td>
+            </tr>
+            <tr>
+              <td>displayAll()</td>
+              <td>Lists records in ascending ID order</td>
+              <td>Ordered list</td>
+            </tr>
+            <tr>
+              <td>exists(id)</td>
+              <td>Checks whether an ID is registered</td>
+              <td>True or false</td>
+            </tr>
+            <tr>
+              <td>count()</td>
+              <td>Returns the number of employees</td>
+              <td>Integer</td>
+            </tr>
+          </table>
+        </div>
+        <h3>2. Invariants</h3>
+        <ol>
+          <li>Every employee ID is unique.</li>
+          <li>The sorted array is always in strictly ascending order.</li>
+          <li>Every ID in the hash table appears exactly once in the sorted array, and the reverse.</li>
+          <li>The record count equals both the number of hash table entries and the sorted array length.</li>
+          <li>A record’s stored ID matches its hash table key and does not change during an update.</li>
+          <li>The hash table load factor stays at or below 0.75; it is resized if needed.</li>
+        </ol>
+        <h3>3. Time and space costs</h3>
+        <div class="w">
+          <table>
+            <tr>
+              <th>Operation</th>
+              <th>Average time</th>
+              <th>Worst time</th>
+            </tr>
+            <tr>
+              <td>register</td>
+              <td>O(n)</td>
+              <td>O(n)</td>
+            </tr>
+            <tr>
+              <td>search</td>
+              <td>O(1)</td>
+              <td>O(n)</td>
+            </tr>
+            <tr>
+              <td>update</td>
+              <td>O(1)</td>
+              <td>O(n)</td>
+            </tr>
+            <tr>
+              <td>displayAll</td>
+              <td>O(n)</td>
+              <td>O(n²)</td>
+            </tr>
+            <tr>
+              <td>exists</td>
+              <td>O(1)</td>
+              <td>O(n)</td>
+            </tr>
+            <tr>
+              <td>count</td>
+              <td>O(1)</td>
+              <td>O(1)</td>
+            </tr>
+          </table>
+        </div>
+        <p>
+          Registration is O(n) because IDs may have to shift in the sorted array. The worst cases for the hash table
+          happen when many keys collide, so displayAll, which does n lookups, can reach O(n²). Total space is O(n): the
+          records, the table slots, and one array of IDs.
+        </p>
+        <h3>4. Comparison of structures</h3>
+        <div class="w">
+          <table>
+            <tr>
+              <th>Structure</th>
+              <th>Search by ID</th>
+              <th>Insert</th>
+              <th>Ordered display</th>
+              <th>Space</th>
+            </tr>
+            <tr>
+              <td>Unsorted array</td>
+              <td>O(n)</td>
+              <td>O(1) amortized</td>
+              <td>O(n log n)</td>
+              <td>O(n)</td>
+            </tr>
+            <tr>
+              <td>Sorted array</td>
+              <td>O(log n)</td>
+              <td>O(n)</td>
+              <td>O(n)</td>
+              <td>O(n)</td>
+            </tr>
+            <tr>
+              <td>Sorted linked list</td>
+              <td>O(n)</td>
+              <td>O(n)</td>
+              <td>O(n)</td>
+              <td>O(n), plus pointers</td>
+            </tr>
+            <tr>
+              <td>Hash table</td>
+              <td>O(1) average</td>
+              <td>O(1) average</td>
+              <td>O(n log n)</td>
+              <td>O(n), plus empty slots</td>
+            </tr>
+          </table>
+        </div>
+        <p>
+          An array is compact and, when sorted, supports binary search, but insertion shifts elements. A linked list
+          inserts easily once the position is known, but finding it requires a linear scan. A hash table gives the
+          fastest lookup but keeps no order.
+        </p>
+        <h3>5. Recommendation</h3>
+        <p>Use a hash table (ID to record) for search and update, and a sorted array of IDs for ordered display.</p>
+        <ul>
+          <li>Lookups take O(1) on average, which serves the efficient retrieval requirement.</li>
+          <li>Ordered display needs no repeated sorting.</li>
+          <li>Insertion costs O(n), at most about 1,000 shifts at this size, which is small.</li>
+        </ul>
+        <p>
+          The trade-off is extra memory and the need to keep both structures consistent. A single sorted array would be
+          a simpler alternative, with O(log n) search (about 10 comparisons for 1,000 records).
+        </p>
+        <h3>6. Related sorting algorithms</h3>
+        <p>Sorting keeps the ID array in ascending order. Each algorithm has a different strength.</p>
+        <div class="w">
+          <table>
+            <tr>
+              <th>Algorithm</th>
+              <th>Best time</th>
+              <th>Average time</th>
+              <th>Worst time</th>
+              <th>Extra space</th>
+              <th>Strength</th>
+            </tr>
+            <tr>
+              <td>Insertion sort</td>
+              <td>O(n)</td>
+              <td>O(n²)</td>
+              <td>O(n²)</td>
+              <td>O(1)</td>
+              <td>Fast on nearly sorted data</td>
+            </tr>
+            <tr>
+              <td>Merge sort</td>
+              <td>O(n log n)</td>
+              <td>O(n log n)</td>
+              <td>O(n log n)</td>
+              <td>O(n)</td>
+              <td>Consistently fast on large lists</td>
+            </tr>
+            <tr>
+              <td>Bubble sort (with early stop)</td>
+              <td>O(n)</td>
+              <td>O(n²)</td>
+              <td>O(n²)</td>
+              <td>O(1)</td>
+              <td>Simple to understand</td>
+            </tr>
+          </table>
+        </div>
+        <ul>
+          <li>
+            Insertion sort suits registration. Placing one new ID into the sorted array is a single insertion step,
+            costing O(n).
+          </li>
+          <li>
+            Merge sort suits the first load of all 1,000 records if they arrive unsorted. It needs roughly 10,000
+            comparisons.
+          </li>
+          <li>
+            Bubble sort is not recommended. On unsorted data it can need about 500,000 comparisons for 1,000 records.
+          </li>
+        </ul>
+        <p>Choice: use merge sort for the initial load, then insertion for each new employee.</p>
+        <h3>7. Using MySQL in a real system</h3>
+        <p>
+          MySQL is a database system that uses SQL, not a data structure. Its default InnoDB engine stores table rows in
+          a B+ tree ordered by the primary key.
+        </p>
+        <pre><code class="sql">CREATE TABLE employees (
+  id INT PRIMARY KEY,
+  name VARCHAR(100) NOT NULL,
+  position VARCHAR(100)
+);
+
+INSERT INTO employees VALUES (1001, 'Sample Name', 'Clerk');
+SELECT * FROM employees WHERE id = 1001;
+UPDATE employees SET position = 'Supervisor' WHERE id = 1001;
+SELECT * FROM employees ORDER BY id;</code></pre>
+        <p>
+          With id as the primary key, registering, searching and updating take O(log n). Listing all records in ID order
+          takes O(n). MySQL maintains the order, so the program needs no separate sorting step.
+        </p>
+        <p>
+          The hash table and sorted array remain the answer for an in-memory design. MySQL is the practical choice when
+          records must be saved permanently.
+        </p>
+      </details>
+      <footer>
+        <p>
+          <strong>Name:</strong> PONCE, CHRISTOPHER AARON U.<br />
+          <strong>Course </strong> DATA STRUCTURES AND ALGORITHMS<br />
+          <strong>Email:</strong> aaronponcesirin@gmail.com<br />
+        </p>
+      </footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
